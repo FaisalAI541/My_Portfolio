@@ -1,0 +1,7 @@
+node_modules
+.next
+test-results
+public
+screenshots
+AGENTS.md
+next-env.d.ts
